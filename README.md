@@ -72,7 +72,3 @@ Data Scientist focused on turning data into actionable insights and production-r
 - LinkedIn: https://www.linkedin.com/in/vaibhavt2c
 - GitHub: https://github.com/vaibhavt2c
 
-
-If you want, I can now:
-- extract and paste exact education lines and project bullet points verbatim from your uploaded resume, including metrics and dates, or
-- add a short case study (reproducible commands + notebook link) for your Customer Churn project.
