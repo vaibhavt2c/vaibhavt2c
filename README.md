@@ -31,7 +31,7 @@ Data Scientist focused on turning data into actionable insights and production-r
 
 ---
 
-## Selected Projects (extracted from resume)
+## Projects 
 
 - Customer Churn Prediction — Built an end-to-end production pipeline to predict customer churn. Responsibilities included data collection and cleaning, extensive feature engineering, model development, evaluation, and deployment.
 
@@ -53,26 +53,9 @@ Data Scientist focused on turning data into actionable insights and production-r
 
 - Aspire Institute
   - Leadership Program, Organizational Leadership · (February 2026 - April 2026)
-
-(Please confirm if these dates and program titles are correct or if you prefer different formatting.)
-
 ---
-
-## How I work
-
-- Start from the business question to define success metrics and data requirements.
-- Emphasize data quality, clear validation strategies, and interpretability.
-- Deliver reproducible code, documented experiments, and practical deployment plans.
-
----
-
 ## Get in touch
 
 - Email: vc677470@gmail.com
 - LinkedIn: https://www.linkedin.com/in/vaibhavt2c
 - GitHub: https://github.com/vaibhavt2c
-
-
-If you want, I can now:
-- extract and paste exact education lines and project bullet points verbatim from your uploaded resume, including metrics and dates, or
-- add a short case study (reproducible commands + notebook link) for your Customer Churn project.
