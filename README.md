@@ -3,7 +3,7 @@
 # Vaibhav Tukaram Chaudhari
 ### **Data Scientist | Applied ML & GenAI Engineer**
 **Pune, India** • [vc677470@gmail.com](mailto:vc677470@gmail.com) • [+91 74209 00467](tel:7420900467)  
-[LinkedIn](https://www.linkedin.com/in/vaibhavt2c) • [GitHub](https://github.com/vaibhavt2c) • [Kaggle](https://www.kaggle.com/vaibhavtchaudhari) • [LeetCode](https://leetcode.com/u/vaibhavt2c/)
+[LinkedIn](https://www.linkedin.com/in/vaibhavt2c)• [Kaggle](https://www.kaggle.com/vaibhavtchaudhari) • [LeetCode](https://leetcode.com/u/vaibhavt2c/)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vaibhavt2c"><img src="https://img.shields.io/badge/Status-Actively_Interviewing-success?style=for-the-badge&logo=target" alt="Status Badge"/></a>
